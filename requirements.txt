@@ -1,0 +1,5 @@
+streamlit
+opencv-python
+pytesseract
+python-Levenshtein
+numpy
